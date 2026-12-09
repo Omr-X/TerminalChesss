@@ -15,8 +15,8 @@ public:
     ChessMoves(const std::pair<int, int>& initPos, const std::pair<int, int>& finalPos, T(&boardRef)[8][8])
     : start(initPos), end(finalPos), board(boardRef) {}
 
-    int deltaRow() { return start.first - end.first; }
-    int deltaCol() { return start.second - end.second; }
+    int deltaRow() const { return start.first - end.first; }
+    int deltaCol() const { return start.second - end.second; }
 
     bool Pawn(bool isBlack) {
         int dir = isBlack ? 1 : -1;
